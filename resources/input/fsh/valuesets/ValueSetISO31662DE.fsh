@@ -1,8 +1,0 @@
-ValueSet: ValueSetISO31662DE
-Id: ValueSetISO31662DE
-Title: "ISO-3166-2:de-Laendercodes"
-Description: "Dieses ValueSet enthält die ISO-3166-2:DE-Codes der deutschen Bundesländer."
-* insert Meta
-* ^meta.profile = $shareablevalueset
-* ^url = "http://fhir.de/ValueSet/iso/bundeslaender"
-* include codes from system CodeSystemISO31662DE
